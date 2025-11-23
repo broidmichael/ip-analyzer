@@ -1,0 +1,9 @@
+# Prevent AI from accessing sensitive files
+.env
+.env.*
+!.env.example
+
+# Other sensitive files
+*.key
+*.pem
+secrets/
